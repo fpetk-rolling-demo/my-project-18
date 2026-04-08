@@ -1,0 +1,14 @@
+apiVersion: pipelinesascode.tekton.dev/v1alpha1
+kind: Repository
+metadata:
+  name: my-project-18
+  namespace: openshift-gitops
+spec:
+  url: https://github.com/fpetk-rolling-demo/my-project-18
+  git_provider:
+    secret:
+      name: pipelines-as-code-secret
+      key: provider.token
+    webhook_secret:
+      name: pipelines-as-code-secret
+      key: webhook.secret
