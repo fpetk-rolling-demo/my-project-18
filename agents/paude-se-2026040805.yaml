@@ -1,0 +1,5 @@
+name: paude-se-2026040805
+statefulset: paude-se-2026040805
+namespace: rhdh-app
+trigger: manual
+branch: my-feature
